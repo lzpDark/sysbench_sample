@@ -33,13 +33,15 @@ try:
     
     # 设置 x 轴刻度，使其只显示测试过的线程数
     plt.xticks(df['threads'])
-    
+   
+
+    # 可选：保存图片
+    plt.savefig('throughput_vs_concurrency.png')
+ 
     # 显示图表
     plt.tight_layout()
     plt.show()
     
-    # 可选：保存图片
-    plt.savefig('throughput_vs_concurrency.png')
 
 except FileNotFoundError:
     print(f"Error: The results file '{FILE_NAME}' was not found. Please run the shell script first.")

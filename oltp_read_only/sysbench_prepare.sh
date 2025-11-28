@@ -1,0 +1,1 @@
+ sysbench --mysql-user='root' --mysql-db='test' --mysql-host='127.0.0.1' --mysql-port='3306' --tables='16'  --table-size='10000' --range-size='5' --db-ps-mode='disable' --skip-trx='on' --mysql-ignore-errors='all' --threads=1 oltp_read_only prepare
